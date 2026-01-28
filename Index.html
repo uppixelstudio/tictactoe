@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tic Tac Toe Imbatível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="menu" class="screen">
+            <img src="logo.png" alt="Logo" class="main-logo">
+            <button onclick="startGame(1)">MODO IMBATÍVEL</button>
+            <button onclick="startGame(2)">2 JOGADORES</button>
+            <div class="credits">Desenvolvido por <span>UP PIXEL STUDIO</span></div>
+        </div>
+
+        <div id="game" class="screen hidden">
+            <div class="status" id="status">Vez do X</div>
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+            <button class="reset-btn" onclick="backToMenu()">SAIR</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
